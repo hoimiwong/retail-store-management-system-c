@@ -1,0 +1,6 @@
+101 Durian S01 C01 70.00 30
+102 Tomato S02 0.60 50
+104 Potato S02 C02 4.00 40
+105 DragonFruit S01 C01 9.00 20
+106 Coca-Cola S03 C03 5.00 20
+107 Apple S01 C01 3.00 20
