@@ -24,6 +24,7 @@ Developed a console-based retail store management system using C programming lan
 
 ## Project Files
 - code.c (Core system and product management module)
+- products file.txt (Sample product data for system input/output)
 
 ## Project Purpose
 This project demonstrates practical application of C programming concepts including data structures, file handling, and modular programming in a real-world system.
