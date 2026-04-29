@@ -23,7 +23,7 @@ Developed a console-based retail store management system using C programming lan
 - Linked List Data Structure
 
 ## Project Files
-- code.c (main program file)
+- code.c (Core system and product management module)
 
 ## Project Purpose
 This project demonstrates practical application of C programming concepts including data structures, file handling, and modular programming in a real-world system.
